@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Memoria Opositora · Método de estudio para opositores</title>
+<meta name="description" content="Guía + 5 bonos para memorizar el temario con práctica con tests y repaso espaciado. Pago único de 9,90 €.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@800&family=Nunito+Sans:wght@400;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#141833;--navy:#1E2340;--red:#FF3B1F;--redd:#D92B12;--yel:#FFD23F;--cream:#FFF6EF;--mut:#5B6180;--grn:#16A34A}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Nunito Sans",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;padding-bottom:80px}
+@media(min-width:860px){body{padding-bottom:0}}
+img{max-width:100%;display:block}h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1;margin:0}p{margin:0}
+.w{max-width:1000px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--red);color:#fff;font-weight:900;font-size:1.08rem;letter-spacing:.02em;text-decoration:none;padding:18px 30px;border-radius:999px;min-height:60px;box-shadow:0 8px 0 var(--redd),0 14px 30px rgba(255,59,31,.35);transition:.12s;text-transform:uppercase}
+.btn:hover{transform:translateY(2px);box-shadow:0 6px 0 var(--redd),0 10px 24px rgba(255,59,31,.35)}
+.note{margin-top:12px;font-size:.88rem;font-weight:700;display:flex;flex-wrap:wrap;gap:6px 16px}.note span:before{content:"✓ ";color:var(--yel)}
+.hero{background:radial-gradient(circle at 75% 40%,#3A1630 0,var(--navy) 55%);color:#fff;padding:34px 0 40px;overflow:hidden}
+.hg{display:grid;gap:24px;align-items:center}@media(min-width:860px){.hg{grid-template-columns:1.1fr .9fr}}
+.pill{display:inline-block;background:var(--yel);color:var(--ink);font-weight:900;font-size:.78rem;padding:6px 14px;border-radius:99px;margin-bottom:14px;letter-spacing:.04em}
+h1{font-size:clamp(2.1rem,6.4vw,3.4rem)}h1 em{font-style:normal;color:var(--red)}
+.hero .sub{margin:16px 0 22px;font-size:1.12rem;color:#D5D9F0;max-width:520px}
+.hero img{filter:drop-shadow(0 20px 40px rgba(0,0,0,.45))}
+.proof{background:var(--red);color:#fff;padding:26px 0}
+.pg{display:grid;gap:16px;text-align:center}@media(min-width:760px){.pg{grid-template-columns:repeat(3,1fr)}}
+.pg b{display:block;font-family:Fraunces,serif;font-size:2.4rem;line-height:1;color:var(--yel)}.pg span{font-weight:800;font-size:.95rem}
+.pg small{display:block;font-size:.72rem;opacity:.85;margin-top:4px}
+section{padding:52px 0}
+.k{font-size:.8rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+h2{font-size:clamp(1.8rem,5vw,2.5rem)}
+.vs{display:grid;gap:14px;margin-top:24px}@media(min-width:760px){.vs{grid-template-columns:1fr 1fr}}
+.vs div{border-radius:22px;padding:22px;font-weight:800;font-size:1.05rem}
+.vs .bad{background:#fff;border:3px solid #F1D5CC;color:var(--mut)}.vs .good{background:var(--navy);color:#fff}
+.vs h3{font-size:1.3rem;margin-bottom:10px}.vs .bad h3{color:var(--red)}.vs .good h3{color:var(--yel)}
+.vs ul{margin:0;padding-left:20px}.vs li{margin-bottom:6px}
+.src{font-size:.78rem;color:var(--mut);margin-top:12px}.src a{color:var(--mut)}
+.dark{background:var(--navy);color:#fff}.dark .k{color:var(--yel)}
+.steps{display:grid;gap:10px;margin-top:24px}@media(min-width:760px){.steps{grid-template-columns:repeat(5,1fr)}}
+.steps div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:16px;font-weight:800}
+.steps i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--red);font-style:normal;font-family:Fraunces,serif;font-size:1.2rem;margin-bottom:8px}
+.box{background:#fff;border:4px solid var(--ink);border-radius:28px;padding:26px;margin-top:24px;box-shadow:10px 10px 0 var(--red);display:grid;gap:22px}@media(min-width:860px){.box{grid-template-columns:.85fr 1.15fr;align-items:center}}
+.items{list-style:none;margin:0;padding:0}.items li{padding:9px 0 9px 32px;border-bottom:1px dashed #E5E1DA;position:relative;font-weight:800}.items li:last-child{border:none}
+.items li:before{content:"✓";position:absolute;left:0;top:8px;width:22px;height:22px;border-radius:50%;background:var(--grn);color:#fff;display:grid;place-items:center;font-size:.8rem}
+.items em{font-style:normal;background:var(--yel);font-size:.66rem;padding:2px 8px;border-radius:99px;margin-right:6px;vertical-align:2px}
+.price{text-align:center;margin-top:14px}.price b{font-family:Fraunces,serif;font-size:3.6rem;color:var(--red);line-height:1}.price small{display:block;color:var(--mut);font-weight:700}
+.box .btn{width:100%;margin-top:14px}
+.gar{display:flex;gap:18px;align-items:center;background:var(--yel);border-radius:24px;padding:22px;font-weight:800}
+.seal{flex:none;width:96px;height:96px;border-radius:50%;background:var(--ink);color:var(--yel);display:grid;place-items:center;text-align:center;font-weight:900;line-height:1.1;font-size:.85rem}
+.gar p{font-weight:700;margin-top:4px}
+.social{margin-top:18px;border:3px dashed #E2C9B8;border-radius:24px;padding:22px;text-align:center;color:var(--mut);font-weight:700}
+.social b{color:var(--ink)}
+details{background:#fff;border-radius:16px;padding:2px 20px;margin-top:10px;border:2px solid #EFE6DE}summary{cursor:pointer;font-weight:900;padding:14px 0}details p{color:var(--mut);padding:0 0 16px}
+.fin{text-align:center;background:var(--red);color:#fff}.fin h2{max-width:640px;margin:0 auto 22px}
+.fin .btn{background:var(--ink);box-shadow:0 8px 0 #000,0 14px 30px rgba(0,0,0,.3)}
+.demo{display:grid;gap:16px;margin-top:24px}@media(min-width:760px){.demo{grid-template-columns:1fr 1fr}}
+.demo figure{margin:0;background:#fff;border:3px solid var(--ink);border-radius:20px;overflow:hidden;box-shadow:6px 6px 0 var(--yel)}
+.demo .sh{height:300px;overflow:hidden;border-bottom:3px solid var(--ink);background:#F4F1EC;display:flex;align-items:flex-start;justify-content:center}
+.demo .sh img{width:100%;object-fit:cover;object-position:top}
+.demo figcaption{padding:14px 16px;font-weight:800}.demo figcaption span{display:block;font-weight:700;color:var(--mut);font-size:.88rem}
+.demo .tag{display:inline-block;background:var(--red);color:#fff;font-size:.68rem;font-weight:900;padding:3px 9px;border-radius:99px;margin-bottom:6px}
+footer{padding:24px 0 34px;text-align:center;color:var(--mut);font-size:.8rem}
+.st{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--navy);padding:10px 14px;display:none}.st.on{display:block}.st .btn{width:100%;min-height:52px;padding:12px;font-size:.95rem}@media(min-width:860px){.st{display:none!important}}
+</style></head><body>
+
+<header class="hero"><div class="w hg">
+ <div>
+  <span class="pill">PARA CUALQUIER OPOSICIÓN</span>
+  <h1>Deja de releer.<br><em>Empieza a recordar.</em></h1>
+  <p class="sub">El método para memorizar el temario con las 2 técnicas de estudio mejor valoradas por la investigación.</p>
+  <a class="btn" href="#oferta">Quiero el método · 9,90 €</a>
+  <div class="note"><span>Pago único</span><span>Acceso inmediato</span><span>Garantía de 15 días</span></div>
+ </div>
+ <img src="img/capa.png" alt="Portada de Memoria Opositora" width="520" height="520">
+</div></header>
+
+<div class="proof"><div class="w pg">
+ <div><b>152.149</b><span>opositores en un solo examen del Estado</span><small>23/05/2026 · INAP</small></div>
+ <div><b>10</b><span>técnicas de estudio analizadas por la ciencia</span><small>Dunlosky et al., 2013</small></div>
+ <div><b>2</b><span>con utilidad alta: las que usa este método</span><small>tests + repaso espaciado</small></div>
+</div></div>
+
+<section><div class="w">
+ <div class="k">Por qué olvidas</div>
+ <h2>Estudiar más horas no sirve si usas las técnicas equivocadas</h2>
+ <div class="vs">
+  <div class="bad"><h3>✕ Utilidad baja</h3><ul><li>Releer el tema</li><li>Subrayar</li><li>Hacer resúmenes</li></ul></div>
+  <div class="good"><h3>✓ Utilidad alta</h3><ul><li>Practicar con tests</li><li>Repasar en días espaciados</li></ul></div>
+ </div>
+ <p class="src">Clasificación de Dunlosky, J. et al. (2013), <i>Psychological Science in the Public Interest</i>, 14(1). <a href="https://www.psychologicalscience.org/journals/pspi/1529100612453266/" target="_blank" rel="noopener">Ver estudio</a> · Dato de opositores: <a href="https://laadministracionaldia.inap.es/noticia.asp?id=1520156" target="_blank" rel="noopener">INAP</a></p>
+</div></section>
+
+<section class="dark"><div class="w">
+ <div class="k">El método</div>
+ <h2>5 pasos. Para cualquier temario.</h2>
+ <div class="steps">
+  <div><i>1</i>Entiende por qué olvidas</div>
+  <div><i>2</i>Convierte cada tema en preguntas</div>
+  <div><i>3</i>Repasa los días 1, 3, 7, 14 y 30</div>
+  <div><i>4</i>Tests y simulacros desde la semana 1</div>
+  <div><i>5</i>Tu rutina de 2, 4 u 8 horas</div>
+ </div>
+</div></section>
+
+<section><div class="w">
+ <div class="k">Mira por dentro</div>
+ <h2>Así son la guía y los bonos</h2>
+ <div class="demo">
+  <figure><div class="sh"><img src="img/demo-ebook.jpg" alt="Página del Módulo 3 de la guía" loading="lazy"></div><figcaption><span class="tag">GUÍA</span>Módulo 3 · El calendario de repasos<span>Página real de la guía.</span></figcaption></figure>
+  <figure><div class="sh" style="align-items:center;background:#fff"><img src="img/demo-planificador.jpg" alt="Ejemplo del planificador de repaso espaciado" loading="lazy"></div><figcaption><span class="tag">BONO</span>Planificador de repaso espaciado<span>Ejemplo con datos ficticios: escribes el tema y la fecha, y marca en naranja lo que toca hoy.</span></figcaption></figure>
+  <figure><div class="sh"><img src="img/demo-plantillas.jpg" alt="Página de plantillas de fichas" loading="lazy"></div><figcaption><span class="tag">BONO</span>Plantillas de fichas y esquemas<span>Página real: fichas de pregunta y respuesta para imprimir.</span></figcaption></figure>
+  <figure><div class="sh"><img src="img/demo-examen.jpg" alt="Página de la guía del día del examen" loading="lazy"></div><figcaption><span class="tag">BONO</span>Guía del día del examen<span>Página real: última semana, víspera y examen.</span></figcaption></figure>
+ </div>
+</div></section>
+
+<section id="oferta"><div class="w">
+ <div class="k">Todo lo que recibes</div>
+ <h2>Guía + 5 bonos por 9,90 €</h2>
+ <div class="box">
+  <img src="img/capa.png" alt="Memoria Opositora: guía y bonos" width="420" height="420">
+  <div>
+   <ul class="items">
+    <li>Guía Memoria Opositora (PDF)</li>
+    <li><em>BONO</em>Planificador de repaso espaciado (Excel / Google Sheets)</li>
+    <li><em>BONO</em>Plantillas de fichas y esquemas</li>
+    <li><em>BONO</em>Rutina para opositores que trabajan</li>
+    <li><em>BONO</em>Guía del día del examen</li>
+    <li><em>BONO</em>Registro de errores y simulacros</li>
+   </ul>
+   <div class="price" id="precio"><b>9,90 €</b><small>Pago único · IVA incluido · Pago seguro con Hotmart</small></div>
+   <a class="btn buy" href="#">Sí, quiero Memoria Opositora</a>
+  </div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="w">
+ <div class="gar"><div class="seal">GARANTÍA<br>15 DÍAS</div><div>Pruébalo sin riesgo<p>Si no es lo que esperabas, pides el reembolso en Hotmart dentro de los 15 días y te devuelven el dinero.</p></div></div>
+ <!-- DEPOIMENTOS: substituir este bloco SÓ por opiniões reais de compradores (com autorização). -->
+ <div class="social"><b>Opiniones de compradores</b><br>Aquí publicaremos solo opiniones reales de quienes usen el método.</div>
+</div></section>
+
+<section style="padding-top:0"><div class="w">
+ <div class="k">Preguntas frecuentes</div>
+ <div id="faq"></div>
+</div></section>
+
+<section class="fin"><div class="w">
+ <h2>Menos tiempo releyendo. Más tiempo recordando.</h2>
+ <a class="btn" href="#oferta">Quiero el método · 9,90 €</a>
+</div></section>
+
+<footer><div class="w">Memoria Opositora · Producto digital vendido y entregado por Hotmart. Guía de técnicas de estudio: no incluye temario ni garantiza aprobar ninguna oposición. Este sitio no forma parte de Meta ni de TikTok.</div></footer>
+<div class="st" id="st"><a class="btn" href="#oferta">Quiero el método · 9,90 €</a></div>
+
+<script>
+/* ======= EDITA AQUÍ ======= */
+const LINK_HOTMART = "https://pay.hotmart.com/D109130078Y";
+const PIXEL_ID = ""; // ID del Pixel de Meta de este producto (opcional)
+/* ========================== */
+if(LINK_HOTMART){for(const a of document.querySelectorAll('.buy')){a.href=LINK_HOTMART;a.rel='noopener'}}
+const faq=[
+["¿Para qué oposición sirve?","Para cualquiera. Enseña técnicas de estudio, no el contenido de un temario concreto."],
+["¿Garantiza que voy a aprobar?","No. Nadie puede garantizarlo. Te damos un sistema de estudio basado en las técnicas mejor valoradas por la investigación."],
+["¿Cómo lo recibo?","Hotmart te envía el acceso por correo al confirmarse el pago. Pago único, sin mensualidades."],
+["¿Y si no me sirve?","Tienes 15 días de garantía: pides el reembolso desde Hotmart."]];
+document.getElementById('faq').innerHTML=faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+const st=document.getElementById('st');
+addEventListener('scroll',()=>{const o=document.getElementById('precio').getBoundingClientRect();st.classList.toggle('on',scrollY>500&&(o.top>innerHeight||o.bottom<0))},{passive:true});
+if(PIXEL_ID){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',PIXEL_ID);fbq('track','PageView')}
+</script>
+</body></html>
